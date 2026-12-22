@@ -37,3 +37,11 @@ TaskFlow is a responsive, web-based task management application developed using 
 ## Author
 
 Ashritha Ambati
+
+## Application Screenshots
+
+### TaskFlow Dashboard
+![TaskFlow Dashboard](taskflow-dashboard.png)
+
+### Task Management and Progress
+![TaskFlow Progress](taskflow-progress.png)
