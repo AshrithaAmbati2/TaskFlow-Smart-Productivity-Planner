@@ -1,0 +1,105 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TaskFlow | Smart Productivity Planner</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="app">
+        <header class="header">
+            <div>
+                <p class="eyebrow">YOUR PERSONAL WORKSPACE</p>
+                <h1>TaskFlow <span>✦</span></h1>
+                <p class="subtitle">Plan your day. Make every moment count.</p>
+            </div>
+            <div class="date-card">
+                <span>Today</span>
+                <strong id="todayDate"></strong>
+            </div>
+        </header>
+
+        <section class="welcome">
+            <div>
+                <h2>Let's make today productive! 🌷</h2>
+                <p>Every small step brings you closer to your goals.</p>
+            </div>
+            <div class="welcome-icon">✿</div>
+        </section>
+
+        <section class="stats">
+            <div class="stat-card">
+                <span class="stat-icon">📋</span>
+                <p>Total Tasks</p>
+                <strong id="totalTasks">0</strong>
+            </div>
+            <div class="stat-card">
+                <span class="stat-icon">⏳</span>
+                <p>Pending</p>
+                <strong id="pendingTasks">0</strong>
+            </div>
+            <div class="stat-card">
+                <span class="stat-icon">✓</span>
+                <p>Completed</p>
+                <strong id="completedTasks">0</strong>
+            </div>
+        </section>
+
+        <section class="task-panel">
+            <div class="panel-heading">
+                <div>
+                    <h2>My Tasks</h2>
+                    <p>Keep track of what matters.</p>
+                </div>
+                <span class="task-label">MY DAILY PLAN</span>
+            </div>
+
+            <form id="taskForm" class="task-form">
+                <input
+                    type="text"
+                    id="taskInput"
+                    placeholder="What would you like to accomplish?"
+                    maxlength="100"
+                    autocomplete="off"
+                    aria-label="New task"
+                >
+                <button type="submit" class="add-btn">+ Add Task</button>
+            </form>
+
+            <div class="filters">
+                <button class="filter active" data-filter="all">All Tasks</button>
+                <button class="filter" data-filter="pending">Pending</button>
+                <button class="filter" data-filter="completed">Completed</button>
+            </div>
+
+            <ul id="taskList" class="task-list"></ul>
+
+            <div id="emptyState" class="empty-state">
+                <div>🌸</div>
+                <h3>No tasks here yet!</h3>
+                <p>Add a task and start making progress.</p>
+            </div>
+
+            <div class="progress-section">
+                <div class="progress-heading">
+                    <span>Daily Progress</span>
+                    <strong id="progressPercent">0%</strong>
+                </div>
+                <div class="progress-track">
+                    <div id="progressBar" class="progress-bar"></div>
+                </div>
+                <p id="progressText">You haven't completed any tasks yet. Let's begin!</p>
+            </div>
+        </section>
+
+        <footer>
+            Made with ♡ for your productive days.
+        </footer>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
